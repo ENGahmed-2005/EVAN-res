@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EVAN Restaurant | نظام الطاولات الذكي</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700;900&family=Cairo:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <script>
+        window.tailwind = window.tailwind || {};
+        window.tailwind.config = {
+            prefix: 'tw-',
+            corePlugins: {
+                preflight: false
+            },
+            theme: {
+                extend: {
+                    fontFamily: {
+                        cinzel: ['Cinzel', 'serif'],
+                        cairo: ['Cairo', 'sans-serif'],
+                    },
+                    colors: {
+                        gold: 'var(--gold)',
+                    }
+                }
+            }
+        };
+    </script>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/html5-qrcode"></script>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- Custom Loading Screen -->
+    <div id="loading-screen" class="loading-screen">
+        <div class="loading-content">
+            <div class="loading-logo">EVAN</div>
+            <div class="loading-subtitle">RESTAURANT & LOUNGE</div>
+            <div class="loading-spinner-wrap">
+                <div class="loading-spinner"></div>
+            </div>
+            <div class="loading-text">جاري تحميل التجربة الفاخرة...</div>
+        </div>
+    </div>
+
+    <div id="navbar"></div>
+
+    <main id="app" role="main">
+        <div id="home-page" class="page active"></div>
+        <div id="menu-page" class="page"></div>
+        <div id="cart-page" class="page"></div>
+        <div id="checkout-page" class="page"></div>
+        <div id="status-page" class="page"></div>
+        <div id="qr-scan-page" class="page"></div>
+        <div id="history-page" class="page"></div>
+        <div id="about-page" class="page"></div>
+    </main>
+
+    <div id="toast-root" role="status" aria-live="polite"></div>
+
+    <script src="js/data.js"></script>
+    <script src="js/state.js"></script>
+    <script src="js/ui.js"></script>
+    <script src="js/pages/home.js"></script>
+    <script src="js/pages/qrscan.js"></script>
+    <script src="js/pages/menu.js"></script>
+    <script src="js/pages/cart.js"></script>
+    <script src="js/pages/checkout.js"></script>
+    <script src="js/pages/status.js"></script>
+    <script src="js/pages/history.js"></script>
+    <script src="js/pages/about.js"></script>
+    <script src="js/main.js"></script>
+
+</body>
+
+</html>
