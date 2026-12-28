@@ -14,7 +14,8 @@ function renderHome() {
       <h1 class="hero-title">EVAN</h1>
       <p class="hero-subtitle">RESTAURANT & LOUNGE</p>
       <div class="ornament">— ✦ —</div>
-      <p class="hero-desc">أرقى المأكولات الشرقية والغربية مع خدمة الطاولات الذكية عبر رمز QR</p>
+      <p class="hero-desc">تجربة تدريبية لواجهة مطعم تحاكي خدمة الطاولات عبر QR والمنيو والطلب، ببيانات محلية دون إرسال طلبات فعلية.</p>
+      <p class="tw-text-sm tw-mb-4"><a class="tw-underline" href="https://ahmed-kahlout-portfolio.vercel.app/ar/profile/#archive">ضمن معرض أعمال أحمد الكحلوت</a></p>
       <div class="hero-actions">
         <button class="btn btn-gold btn-lg" onclick="navigate('${State.tableNumber ? 'menu' : 'qr-scan'}')">
           ${State.tableNumber ? '🍽️ تصفح المنيو' : '📱 ابدأ بمسح QR'}
@@ -27,9 +28,9 @@ function renderHome() {
     <div class="stats-row">
       ${[
         { icon:'🍽️', val:'30+',  label:'صنف متنوع'      },
-        { icon:'⭐',  val:'4.9',  label:'تقييم العملاء'  },
-        { icon:'⏱️', val:"15′",  label:'متوسط التحضير'  },
-        { icon:'📍',  val:'20',   label:'طاولة مخدومة'   },
+        { icon:'⭐',  val:'4.9',  label:'تقييم افتراضي'  },
+        { icon:'⏱️', val:"15′",  label:'وقت تحضير افتراضي'  },
+        { icon:'📍',  val:'20',   label:'طاولة تجريبية'   },
       ].map(s => `
         <div class="stat-card">
           <div class="stat-icon">${s.icon}</div>

@@ -41,6 +41,8 @@ function renderQRScan() {
         <div class="hero-badge tw-inline-flex tw-mx-auto tw-mb-4">📱 EVAN QR SCANNER</div>
         <h1 class="tw-font-cinzel tw-text-2xl tw-mb-2">Select Your Table</h1>
         <p class="tw-text-sm tw-text-[var(--text-2)]">Scan the QR code on your table using the mobile scanner, or select manually</p>
+        <p class="tw-text-sm tw-mt-3">EVAN Restaurant تجربة تدريبية لاختيار الطاولة وتصفح المنيو والطلب عبر QR، ببيانات محاكاة محلية دون إرسال طلبات فعلية.</p>
+        <p class="tw-text-xs tw-mt-2"><a class="tw-underline" href="https://ahmed-kahlout-portfolio.vercel.app/ar/profile/#archive">ضمن معرض أعمال أحمد الكحلوت</a></p>
       </div>
 
       <!-- Scan Mode Navigation Tabs -->
